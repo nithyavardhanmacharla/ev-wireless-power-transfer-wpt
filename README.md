@@ -3,7 +3,7 @@
 Design, circuit simulation (**MATLAB/Simulink**), and 3D finite-element electromagnetic verification (**ANSYS Maxwell 3D**) of a **25 kHz Wireless Power Transfer (WPT)** system for Electric Vehicle (EV) charging.
 
 > **B.E. Mini Project (EEE)** — Department of Electrical Engineering, University College of Engineering (A), Osmania University, Hyderabad  
-> **Authors:** B. Sharath Chandra, M. Nithya Vardhan, A. Uday, M. Anvesh  
+> **Author:** M. Nithya Vardhan  
 > **Guide:** Dr. E. Sreeshobha, Associate Professor, Department of Electrical Engineering
 
 ---
