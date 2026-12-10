@@ -63,9 +63,8 @@ To independently evaluate the lumped coupling assumption (`k ≈ 0.909`), a 3D A
 
 | File | Description |
 | --- | --- |
-| [`WPT_final.slx`](WPT_final.slx) | Primary verified MATLAB/Simulink (`R2024a`) WPT circuit model |
-| [`WPT_final_2.slx`](WPT_final_2.slx) | Updated MATLAB/Simulink (`R2024a`) WPT model variant |
-| [`javedfinal.slx`](javedfinal.slx) | Reference/baseline Simulink (`R2014a`) WPT model |
+| [`wpt_FINAL.slx`](wpt_FINAL.slx) | Final MATLAB/Simulink (`R2014a`) WPT circuit model |
+| [`WPT_final_2.slx`](WPT_final_2.slx) | MATLAB/Simulink (`R2024a`) WPT model variant |
 | [`minor_project_report.pdf`](minor_project_report.pdf) | Complete 22-page project report (PDF) covering math formulation, Simulink architecture, Maxwell 3D FEA, and hardware roadmap |
 | [`WPT_Project_Report_FINAL.docx`](WPT_Project_Report_FINAL.docx) | Editable Word version of the final project report |
 
@@ -73,7 +72,7 @@ To independently evaluate the lumped coupling assumption (`k ≈ 0.909`), a 3D A
 
 ## How to Run
 
-1. Open **MATLAB/Simulink** (`R2024a` or newer) with **Simscape Electrical** (Specialized Power Systems).
-2. Open [`WPT_final.slx`](WPT_final.slx) or [`WPT_final_2.slx`](WPT_final_2.slx).
+1. Open **MATLAB/Simulink** (`R2014a` or newer for `wpt_FINAL.slx`; `R2024a` or newer for `WPT_final_2.slx`) with **Simscape Electrical** (Specialized Power Systems).
+2. Open [`wpt_FINAL.slx`](wpt_FINAL.slx) or [`WPT_final_2.slx`](WPT_final_2.slx).
 3. Ensure `powergui` is set to **Discrete** with sample time `1e-6 s` (`1 µs`).
 4. Click **Run** and inspect the `Final Output`, `Final Output1`, and `HF Out` scopes.
